@@ -9,6 +9,11 @@ design, and getting systems to behave predictably enough to run unattended.
 
 ### Selected work
 
+**[agent-factory](https://github.com/Jesse-Lee-Hughes/agent-factory)** — an agentic software
+factory. Two loops — Intake (idea → agent-ready spec) and Execution (spec → merged, verified code) —
+bounded by two deterministic checkpoints: an objective `make verify` gate and human merge. The
+contract between them is *agent-ready*: a ticket whose acceptance criteria are expressible as tests.
+
 **[equanimity](https://github.com/Jesse-Lee-Hughes/equanimity)** — a skill factory. AI-authored
 capabilities are written acceptance-test-first, then proven against a throwaway app inside a
 graduated sandbox (Dry → Sandbox → Contained-real → Production) before anything is trusted to use
